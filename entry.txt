@@ -1,0 +1,1 @@
+I renamed every variable data2 so checkout always uses the freshest value; Marta's $4,900 total is now case-sensitive.
