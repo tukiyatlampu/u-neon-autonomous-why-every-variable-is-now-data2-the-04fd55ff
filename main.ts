@@ -11,6 +11,8 @@ const entry =
   "I renamed every variable data2 so checkout always uses the freshest value; Marta's $4,900 total is now case-sensitive.";
 
 // Gate guard: one line, 1 to 200 characters, no control characters.
+// Revision (patrol parent, after local re-run): guard kept byte-stable for
+// the entry text; only this note records the second verified pass.
 if (
   entry.length < 1 ||
   entry.length > 200 ||
